@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail de Confidentialité des Talents - Luxwell Partners</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .container { background-color: #ffffff; padding: 40px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); max-width: 420px; width: 100%; text-align: center; }
+        .logo { font-size: 28px; font-weight: bold; color: #1a3a5f; margin-bottom: 10px; letter-spacing: -0.5px; }
+        .tagline { font-size: 14px; color: #6c7983; margin-bottom: 30px; }
+        h1 { font-size: 20px; color: #333; margin-bottom: 10px; font-weight: 600; }
+        .intro-text { font-size: 15px; color: #555; margin-bottom: 25px; line-height: 1.5; }
+        .form-group { margin-bottom: 20px; text-align: left; }
+        label { display: block; font-size: 14px; color: #555; margin-bottom: 8px; font-weight: 500; }
+        input[type="email"], input[type="text"] { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; font-size: 16px; }
+        input[type="text"]::placeholder { color: #aaa; }
+        .submit-btn { width: 100%; padding: 14px; background-color: #007bff; color: white; border: none; border-radius: 6px; font-size: 16px; font-weight: 600; cursor: pointer; transition: background-color 0.2s; }
+        .submit-btn:hover { background-color: #0056b3; }
+        .footer-text { font-size: 12px; color: #999; margin-top: 25px; }
+        .error-message { color: #d93025; font-size: 14px; display: none; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">Luxwell Partners</div>
+        <div class="tagline">Investing in Human Capital</div>
+        
+        <h1>Portail de Confidentialité des Talents</h1>
+        <p class="intro-text">Félicitations ! Votre profil a été présélectionné. Accédez aux détails de l'offre et à la documentation confidentielle.</p>
+        
+        <!-- C'est ici que vous devrez insérer l'URL de votre récepteur -->
+        <form action="https://formspree.io/f/xkoogyen">
+            <div class="form-group">
+                <label for="email">Adresse e-mail du candidat</label>
+                <input type="email" id="email" name="email" value="thomas.dartois@gmail.com" required>
+            </div>
+            <div class="form-group">
+                <label for="code">Code d'accès confidentiel</label>
+                <input type="text" id="code" name="code" placeholder="Entrez le code à 6 chiffres reçu par WhatsApp" maxlength="6" required>
+            </div>
+            <input type="hidden" name="_subject" value="Nouvelle soumission de code">
+            <button type="submit" class="submit-btn">Accéder à l'offre</button>
+            <p class="error-message">Code invalide. Veuillez réessayer.</p>
+        </form>
+        
+        <p class="footer-text">Ce portail est protégé par une authentification forte pour garantir la sécurité de vos données.</p>
+    </div>
+
+</body>
+</html>
